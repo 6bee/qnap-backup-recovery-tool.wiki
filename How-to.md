@@ -15,10 +15,10 @@ Run **Generate-AWS-Configuration-Template.cmd** to generate a template json file
   "RestoreDirectory": "C:/restore-decrypted-decompressed/S3"
 }
 ```
-2. Run the configuration for data recovery from AWS S3 to local restore directory. You may do so by either double clicking **Restore-S3-Bucket.cmd** or simply drag'n'drop the config file onto this batch file.
+2. Run the configuration for data recovery from Amazon S3 to local restore directory. You may do so by either double clicking **Restore-S3-Bucket.cmd** or simply drag'n'drop the config file onto this batch file.
 
 ## Restore Glacier Vaults
-Data recovery from AWS Glacier requires multiple process to run:
+Data recovery from Amazon S3 Glacier requires multiple process to run:
 1. Run **GlacierRestore-Run-BackgroundTasks.cmd** to run background processes and monitor progress.
 2. Save a json configuration file with the following structure:
 ```json
