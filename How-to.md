@@ -78,4 +78,4 @@ However, depending on the application and version used to create the backup, *Ar
   "SHA256TreeHash": "5ad1a94..."
  }
 ```
-The two cases documented are handled transparently by the tool.
+These cases are handled transparently by the tool.
