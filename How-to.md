@@ -1,8 +1,8 @@
-### Generate Configuration Template
+## Generate Configuration Template
 Run *Generate-AWS-Configuration-Template.cmd* to generate a template file to be configured and used as *config.json* for data recovery.
 
-### Restore S3 Buckets
-Save *config.json* configuration file with the following structure and run the configuration with *Restore-S3-Bucket.cmd* for data recovery from AWS S3 to local restore directory:
+## Restore S3 Buckets
+1. Save a json configuration file with the following structure:
 ```json
 {
   "AccessKey": "123456",
@@ -12,14 +12,15 @@ Save *config.json* configuration file with the following structure and run the c
     { "S3Uri": "s3://bucket_2/foo/bar" }
   ],
   "DecryptionPassword": "abcdefghijklmnopqrstuvwxyz",
-  "RestoreDirectory": "C:\\restore-decrypted-decompressed\\S3"
+  "RestoreDirectory": "C:/restore-decrypted-decompressed/S3"
 }
 ```
+2. Run the configuration for data recovery from AWS S3 to local restore directory. You may do so by either double clicking **Restore-S3-Bucket.cmd** or simply drag'n'drop the config file onto this batch file.
 
-### Restore Glacier Vaults
+## Restore Glacier Vaults
 Data recovery from AWS Glacier requires multiple process to run:
 1. Run *GlacierRestore-Run-BackgroundTasks.cmd* to run background processes and monitor progress.
-2. Save *config.json* configuration file with the following structure and run the configuration with *GlacierRestore-Start-VaultRestore.cmd* to trigger asynchronous data recovery from AWS Glacier to local restore directory:
+2. Save a json configuration file with the following structure:
 ```json
 {
   "AccountId": "123456789012",
@@ -34,8 +35,9 @@ Data recovery from AWS Glacier requires multiple process to run:
   "RestoreDirectory": "C:\\restore-decrypted-decompressed\\Glacier"
 }
 ```
+3. Run the configuration with **GlacierRestore-Start-VaultRestore.cmd** to trigger asynchronous data recovery from AWS Glacier to local restore directory. You may do so by either double clicking **GlacierRestore-Start-VaultRestore.cmd** or simply drag'n'drop the config file onto this batch file.
 
-**If anything goes wrong**
+### If anything goes wrong
 
 As long the data remains provisioned for recovery on AWS Glacier, *GlacierRestore-Run-BackgroundTasks.cmd* may be re-launched to resume on data recovery triggered earlier.
 
@@ -51,7 +53,7 @@ To resume a failed request, the corresponding json file may simply be moved from
 
 A log file as well as all json files are stored in *%temp%\qnap-backup-recovery-tool*.
 
-**File Name Recovery**
+### File Name Recovery
 Since Glacier does not deal with files but handles binary blobs only, QNAP stores file information in the so called `ArchiveDescription` field which is part of the metadata than can be set for each blob:
 ```json
 {
