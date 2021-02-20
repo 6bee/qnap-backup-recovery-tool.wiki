@@ -51,7 +51,7 @@ All processing is file based. Each process step takes it's input from the file s
 
 To resume a failed request, the corresponding json file may simply be moved from *failure* directory back to *pending* to be picked-up and processed again.
 
-A log file as well as all json files are stored in *%temp%\qnap-backup-recovery-tool*.
+A log file as well as all job files are stored under *%temp%\qnap-backup-recovery-tool*.
 
 ### File Name Recovery
 Since Glacier does not deal with files but handles binary blobs only, QNAP stores file information in the so called `ArchiveDescription` field which is part of the metadata than can be set for each blob:
