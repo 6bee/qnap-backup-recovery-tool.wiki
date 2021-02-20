@@ -1,5 +1,5 @@
 ## Generate Configuration Template
-Run *Generate-AWS-Configuration-Template.cmd* to generate a template file to be configured and used as *config.json* for data recovery.
+Run **Generate-AWS-Configuration-Template.cmd** to generate a template file to be configured and used as *config.json* for data recovery.
 
 ## Restore S3 Buckets
 1. Save a json configuration file with the following structure:
@@ -19,7 +19,7 @@ Run *Generate-AWS-Configuration-Template.cmd* to generate a template file to be 
 
 ## Restore Glacier Vaults
 Data recovery from AWS Glacier requires multiple process to run:
-1. Run *GlacierRestore-Run-BackgroundTasks.cmd* to run background processes and monitor progress.
+1. Run **GlacierRestore-Run-BackgroundTasks.cmd** to run background processes and monitor progress.
 2. Save a json configuration file with the following structure:
 ```json
 {
