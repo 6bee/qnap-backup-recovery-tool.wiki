@@ -1,5 +1,3 @@
-## How-to 
-
 ### Generate Configuration Template
 Run *Generate-AWS-Configuration-Template.cmd* to generate a template file to be configured and used as *config.json* for data recovery.
 
