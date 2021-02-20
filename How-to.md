@@ -1,5 +1,5 @@
 ## Generate Configuration Template
-Run **Generate-AWS-Configuration-Template.cmd** to generate a template file to be configured and used as *config.json* for data recovery.
+Run **Generate-AWS-Configuration-Template.cmd** to generate a template json file to be configured and used for data recovery.
 
 ## Restore S3 Buckets
 1. Save a json configuration file with the following structure:
