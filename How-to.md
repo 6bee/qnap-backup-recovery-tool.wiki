@@ -32,7 +32,7 @@ Data recovery from AWS Glacier requires multiple process to run:
     { "VaultName": "vault_2" }
   ],
   "DecryptionPassword": "abcdefghijklmnopqrstuvwxyz",
-  "RestoreDirectory": "C:\\restore-decrypted-decompressed\\Glacier"
+  "RestoreDirectory": "C:/restore-decrypted-decompressed/Glacier"
 }
 ```
 3. Run the configuration with **GlacierRestore-Start-VaultRestore.cmd** to trigger asynchronous data recovery from AWS Glacier to local restore directory. You may do so by either double clicking **GlacierRestore-Start-VaultRestore.cmd** or simply drag'n'drop the config file onto this batch file.
