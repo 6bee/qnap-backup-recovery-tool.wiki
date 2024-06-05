@@ -54,7 +54,7 @@ To resume a failed request, the corresponding json file may simply be moved from
 A log file as well as all job files are stored under *%temp%\qnap-backup-recovery-tool*.
 
 ### File Name Recovery
-Since Glacier does not deal with files but handles binary blobs only, QNAP stores file information in the so called `ArchiveDescription` field which is part of the metadata than can be set for each blob:
+Since Glacier does not deal with files but handles binary blobs only, QNAP stores file information in the so called `ArchiveDescription` field which is part of the metadata that can be set for each blob:
 ```json
 {
   "ArchiveId": "abc...",
